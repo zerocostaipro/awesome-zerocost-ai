@@ -592,6 +592,7 @@ Maintained and empirically verified by the [ZeroCostAI Verification Lab](https:/
 - **[Outfit Finder](https://zerocostai.pro/tool/outfit-finder/)** — Looking to describe this outfit with AI? Read our 2026 hands-on review of Outfit Finder: free photo-to-fashion search, garment attribute prompts, and zero-cost alternatives.
 - **[Perplexity](https://zerocostai.pro/tool/perplexity/)** — Perplexity: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.
 - **[Poe](https://zerocostai.pro/tool/poe/)** — Poe: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat, no sign-up. Free S1 Mini, S1, S1 Pro, S2 Coder and S3; premium S4 and S4.1. API, tools and reasoning; trained by Seb AI Inc. (URL spelling intentional)
 - **[Sider AI](https://zerocostai.pro/tool/sider-ai/)** — Sider AI: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.
 - **[SiteSpeakAI](https://zerocostai.pro/tool/sitespeakai/)** — SiteSpeakAI: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.
 - **[text.ai](https://zerocostai.pro/tool/text_ai/)** — text.ai: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.
